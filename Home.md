@@ -2,8 +2,6 @@ The Stargazers are members of the _Intergalactic Alliance_ paving the way for pe
 
 # Communication
 
-js console.log("Hello World");
-
 Stargazers are fluent in **JavaScript**, so once you connect to their network, simply type in a message into their console.
 
 ```js
